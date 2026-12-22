@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F8F8F6;
+  --surface: #FFFFFF;
+  --surface-muted: #F2F2EE;
+  --text-primary: #171717;
+  --text-secondary: #737373;
+  --accent: #315CF5;
+  --accent-hover: #244AD4;
+  --success: #16865D;
+  --error: #DC4545;
+  --warning: #D98A20;
+  --border: #E8E8E5;
+}
+
+.dark {
+  --bg: #101113;
+  --surface: #17181C;
+  --surface-muted: #1E2026;
+  --text-primary: #F5F5F4;
+  --text-secondary: #A1A1AA;
+  --accent: #4C74FF;
+  --accent-hover: #3B63F5;
+  --success: #1FA876;
+  --error: #EF5B5B;
+  --warning: #E89D35;
+  --border: #262830;
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
